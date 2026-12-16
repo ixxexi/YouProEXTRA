@@ -15,12 +15,20 @@
       "iconURL": "https://raw.githubusercontent.com/ixxexi/YouProEXTRA/main/source/icon.png",
       "tintColor": "FF0000",
       "category": "photo-video",
-      "version": "20.21.6",
-      "versionDate": "2026-12-13",
-      "versionDescription": "YouTube 20.21.6 | YouTubePlus 6.0.1 (patched upstream build)\n\nUpstream mrdrvt99/YouProEXTRA release ytl-ipa5 with these tweaks removed: none.",
-      "downloadURL": "https://github.com/ixxexi/YouProEXTRA/releases/download/p-ytl-ipa5-872122394/YouTubePlus_20.21.6_6.0.1.ipa",
-      "size": 125730693,
+      "version": "19.20.2",
+      "versionDate": "2026-12-16",
+      "versionDescription": "YouTube 19.20.2 | YouTubePlus 6.0.2 (patched upstream build)\n\nUpstream mrdrvt99/YouProEXTRA release ytl-ipa4 with these tweaks removed: none.",
+      "downloadURL": "https://github.com/ixxexi/YouProEXTRA/releases/download/p-ytl-ipa4-889871963/YouTubePlus_19.20.2_6.0.2.ipa",
+      "size": 117181142,
       "versions": [
+        {
+          "version": "19.20.2",
+          "date": "2026-12-16",
+          "localizedDescription": "YouTube 19.20.2 | YouTubePlus 6.0.2 (patched upstream build)\n\nUpstream mrdrvt99/YouProEXTRA release ytl-ipa4 with these tweaks removed: none.",
+          "downloadURL": "https://github.com/ixxexi/YouProEXTRA/releases/download/p-ytl-ipa4-889871963/YouTubePlus_19.20.2_6.0.2.ipa",
+          "size": 117181142,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "20.21.6",
           "date": "2026-12-13",
